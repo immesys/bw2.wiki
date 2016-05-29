@@ -48,9 +48,11 @@ This separation of the direction of information flow is essential for having a g
 
 In addition to the having the correct structure. A service MUST provide a "lastalive" metadata key on the service and each implemented interface. For example, the service "s.foo" implementing "i.bar" and "i.baz" should have a lastalive message persisted to the following URIs:
 
+```
 namespace/prefix/s.foo/!meta/lastalive
 namespace/prefix/s.foo/_/i.bar/!meta/lastalive
 namespace/prefix/s.foo/_/i.baz/!meta/lastalive
+```
 
 There reason for this choice of URI is that it does not overlap with standard signal/slot structure so granting DOTs on signal/slot endpoints will not accidentally let a consumer overwrite the lastalive tags. The reason these exist at all is because BOSSWAVE URIs are lightweight (unlike, e.g. Kafka), and so there is no way to know that a URI exists unless there is a persisted message there. By persisting these tags, it becomes possible to answer questions such as "what services exist?" "which interfaces does this service provide?" and "is this service still alive?".
 

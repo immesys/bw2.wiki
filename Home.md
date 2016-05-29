@@ -12,4 +12,8 @@ A "service" in this context, is a process running somewhere that is providing so
 
 Some examples can be found here: [here](https://github.com/immesys/bw2-examples)
 
-- TODO collate the examples
+For more details about what a service is expected to provide, and the URI schema, read the [[Services Page|Services]]
+
+## Views
+
+A "View" is a bit like a view in the SQL context, in that it materializes a query into a set of resources that can be interacted with (both publish and subscribe). It is particularly engineered to work with services, not arbitrary URIs. For more information, read the [[Views overview|Views]].

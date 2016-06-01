@@ -95,6 +95,14 @@ func main() {
 }
 ```
 
+## Sending and Receiving Data
+
+how to use slots and signals
+
+## Configuring Drivers
+
+standardizing how to give parameters to drivers
+
 ## Metadata
 
 Metadata is descriptive data attached to a service, an instance, an interface, or a signal/slot.

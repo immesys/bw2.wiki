@@ -80,7 +80,8 @@ func main() {
     // need an entity file to define "who" this driver is
     // here we grab the file name from the environment, but we could also
     // hard code it or fetch it from a configuration file
-    client.SetEntityFromEnvironOrExit(os.Getenv("BW2_DEFAULT_ENTITY"))
+    client.SetEntityFileOrExit(os.Getenv("BW2_DEFAULT_ENTITY"))
+    // the above is equivalent to client.SetEntityFromEnvironOrExit()
 
     // the root of the URI for the driver, i.e. "where" it is deployed
     baseuri := "scratch.ns/mydrivers"

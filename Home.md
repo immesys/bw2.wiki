@@ -18,7 +18,7 @@ For more details about what a service is expected to provide, and the URI schema
 
 "Drivers" are specialized services typically for exposing web services or physical devices to the BW overlay network.
 
-Drivers can be found at [bw2-contrib](https://github.com/immesys/bw2-contrib), and additional drivers should be added via Pull Request.
+Drivers can be found at [bw2-contrib](https://github.com/SoftwareDefinedBuildings/bw2-contrib), and additional drivers should be added via Pull Request.
 
 An overview of drivers, including *metadata*, *URI structure*, and *permissions* can be found at the [[Drivers Page|Drivers]]
 

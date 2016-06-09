@@ -38,3 +38,22 @@ You can also combine expressions, for example
          ]
 }
 ```
+
+There is also a query construct to determine if a metadata key exists:
+
+```
+{
+  "meta": {"$has": "keyname"},
+}
+```
+
+To check if multiple keys exist, use the `$and` construct:
+
+```
+{
+  "$and": [
+    {"$has": "key1"},
+    {"$has": "key2"},
+  ],
+}
+```

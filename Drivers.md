@@ -250,3 +250,5 @@ We can (separately or together):
 **TODO**: spawnpoint permissions
 
 ## Archiving
+
+Please see documentation at: https://github.com/gtfierro/giles2/wiki/BOSSWAVE

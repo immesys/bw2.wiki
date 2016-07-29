@@ -4,7 +4,11 @@ Here is a collection of information for BW developers
 
 At present, the most supported bw2 bindings are the golang bindings. This is partly because the developers prefer using Go for designing services. You can find these [here](https://github.com/immesys/bw2bind).
 
-- jack add your bindings here
+Other bindings are also available:
+  * [Android](https://github.com/SoftwareDefinedBuildings/bw2android): Compatible with the Hadron release.
+  * [Java](https://github.com/SoftwareDefinedBuildings/bw2java): Requires Java 7 features. Somewhat out of date, compatible with the Dragonborn release.
+  * [Python](https://github.com/SoftwareDefinedBuildings/bw2python): Intended for Python 2 apps. Compatible with the Hadron release.
+  * [Scala](https://github.com/SoftwareDefinedBuildings/bw2scala): Somewhat out of date. Compatible with the Dragonborn release.
 
 ## Services
 
